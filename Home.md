@@ -6,3 +6,4 @@ Problem: https://github.com/Sanjay-George/Web-Automator/wiki/Crawl-a-simple-blog
 Solution: https://github.com/Sanjay-George/Web-Automator/wiki/Crawl-a-simple-blogging-website-%7C-Solution-using-Web-Automator
 
 ## Documentation
+1. Installation and Set up: https://github.com/Sanjay-George/Web-Automator#installation-and-set-up
