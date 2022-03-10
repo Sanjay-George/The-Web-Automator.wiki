@@ -1,6 +1,6 @@
-## Mission, should you choose to accept
+## Mission, should you choose to accept:
 
-Let's crawl a simple blog. You can the repo here. It's a simple blog built with nextJS``
+Let's crawl a simple blog. You can find the repo here. It's a simple blog built with `nextJS`
 
 On the home page, we can see links to various *important and informative* articles.
 ![image](https://user-images.githubusercontent.com/10389062/157648881-44b0ceca-ccdf-4816-8793-c0a1c8e05042.png)
