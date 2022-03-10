@@ -1,5 +1,3 @@
-# Configuring a crawler
-
 1. Click on the Add button to add a new crawler
 
 ![image](https://user-images.githubusercontent.com/10389062/157644512-db9e5860-eca2-4b15-9752-879f831f51ae.png)
