@@ -79,7 +79,13 @@ There's no need for `select similar` here since there's only 1 heading, 1 date, 
 
 12. We are done with the configuration. Close the chromium browser.
 
+13. We can check the DB to see what the configChain looks like. Should look something like below
+![image](https://user-images.githubusercontent.com/10389062/157655874-a372f649-dd3f-476d-9936-d5b5408d5a97.png)
 
+## Running the Crawler
+In the Web Automator Panel, click on the `play` button to run the crawler. The crawler will run and store the data in `./data` folder. A screen recording will be captured and stored in `./captures` folder.
+
+![image](https://user-images.githubusercontent.com/10389062/157656388-6280ac78-bc71-4de1-807e-e7737f49b64d.png)
 
 
 
