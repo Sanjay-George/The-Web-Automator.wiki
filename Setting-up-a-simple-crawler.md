@@ -25,6 +25,7 @@ Let's try to set up a crawler to go to each article page and scrape the data in 
 
 
 ## Configuration 
+Once we are done setting up the Panel and crawler server, do the following: 
 
 1. Click on the Add button to add a new crawler
 
@@ -64,6 +65,19 @@ There are 3 important concepts that we need to know while configuring a crawler 
 
 9. In the article detail page, hover over any of the data components, ie., heading, date, or content paragraph. Right click and select `Configure State` this time.
 ![image](https://user-images.githubusercontent.com/10389062/157653240-6d92b658-e3b1-425f-aa4c-b8c0116ae3d8.png)
+
+10. Enter the state configuration as shown below. State is basically a collection of key-value pairs.
+![image](https://user-images.githubusercontent.com/10389062/157654779-88a35e09-569f-42f0-ac77-4e9e518a37cd.png)
+
+Use the `add` button to add more key values (we have 3 key-values on the page: heading, date, and content).
+
+Use the `edit` button next to the `value` input box to select the element to scrape data from.
+
+There's no need for `select similar` here since there's only 1 heading, 1 date, and 1 content paragraph.
+
+11. Click on the `Configure` button. 
+
+12. We are done with the configuration. Close the chromium browser.
 
 
 
