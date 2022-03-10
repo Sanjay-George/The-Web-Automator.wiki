@@ -4,7 +4,7 @@
 
 ![image](https://user-images.githubusercontent.com/10389062/157644512-db9e5860-eca2-4b15-9752-879f831f51ae.png)
 
-2. In the popup, add the name of the website and its url
+2. In the popup, add the name of the website to be crawled and its url.
 
 ![image](https://user-images.githubusercontent.com/10389062/157644691-35c1fa8f-619f-4f3b-94f8-cc19d22235eb.png)
 
