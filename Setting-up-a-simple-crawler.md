@@ -1,4 +1,4 @@
-# Setting up a simple crawler
+# Configuring a crawler
 
 1. Click on the Add button to add a new crawler
 
@@ -11,3 +11,12 @@
 3. Click the `settings` icon to configure the crawler.
 
 ![image](https://user-images.githubusercontent.com/10389062/157645010-32a94d14-3721-4456-9de3-050857bbaf25.png)
+
+This will open a chromium browser where we can do further configuration. 
+
+## Theory Time!
+There are 2 important concepts that we need to know while configuring a crawler in the web automator. 
+
+**1. Actions:** interactions to perform on the website, such as click, type, press a key, etc.
+
+**2. States:** components on the webpage from which we scrape the data
