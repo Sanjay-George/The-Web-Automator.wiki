@@ -64,6 +64,6 @@ In the Web Automator Panel, click on the `play` button to run the crawler. The c
 
 ![image](https://user-images.githubusercontent.com/10389062/157656388-6280ac78-bc71-4de1-807e-e7737f49b64d.png)
 
-That's it! It might be a bit complicated to get used to configuring actions and states, in the beginning. But, with a bit of practice, we essentially have a powerful automator that can be completely configured, just by using panels. 
+That's it! It might be a bit complicated, at first, to get used to configuring actions and states. But, with a bit of practice, we essentially have a powerful automator that can be completely configured through panels. 
 
 
