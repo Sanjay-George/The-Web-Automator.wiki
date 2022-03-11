@@ -7,3 +7,4 @@ Solution: https://github.com/Sanjay-George/Web-Automator/wiki/Crawl-a-simple-blo
 
 ## Documentation
 1. Installation and Set up: https://github.com/Sanjay-George/Web-Automator#installation-and-set-up
+2. Actions, States and Config Chain: https://github.com/Sanjay-George/Web-Automator/wiki/Actions,-States,-ConfigChain
