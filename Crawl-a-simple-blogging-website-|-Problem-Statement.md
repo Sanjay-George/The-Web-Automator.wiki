@@ -23,6 +23,8 @@ Let's try to set up a crawler to go to each article page and scrape the data in 
 }
 ```
 
+**Find the [step-by-step solution here](https://github.com/Sanjay-George/Web-Automator/wiki/Crawl-a-simple-blogging-website-%7C-Solution-using-Web-Automator)**
+
 
 
 
