@@ -19,13 +19,13 @@ Let's try to set up a crawler to go to each article page and scrape the data in 
     {
       "name": "Yet Another Lorem Ipsum",
       "data": {
-                  "heading": "Yet Another Lorem Ipsum",
-                  "date": "January 2, 2020",
-                  "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut..."
-              }
+        "heading": "Yet Another Lorem Ipsum",
+        "date": "January 2, 2020",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut..."
+      }
     }, 
-    {...}, 
-    {...}
+    { "name": "", "data": {} }, 
+    { "name": "", "data": {} }
   ]
 }
       
