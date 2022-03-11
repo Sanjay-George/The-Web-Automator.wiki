@@ -1,7 +1,7 @@
 ## Tutorial
 
 ### 1. Set up Web Automator to crawl a simple blogging website
-Problem: https://github.com/Sanjay-George/Web-Automator/wiki/Crawl-a-simple-blogging-website-%7C-Problem-Statement
+Objective: https://github.com/Sanjay-George/Web-Automator/wiki/Crawl-a-simple-blogging-website-%7C-Problem-Statement
 
 Solution: https://github.com/Sanjay-George/Web-Automator/wiki/Crawl-a-simple-blogging-website-%7C-Solution-using-Web-Automator
 
