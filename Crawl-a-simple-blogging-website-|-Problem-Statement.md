@@ -12,15 +12,23 @@ On clicking an article, the corresponding details page opens. Each article has a
 
 ***
 Let's try to set up a crawler to go to each article page and scrape the data in the form 
+
 ```
 {
   "articles": [
     {
-      "content": {}
-    },
-
+      "name": "Yet Another Lorem Ipsum",
+      "data": {
+                  "heading": "Yet Another Lorem Ipsum",
+                  "date": "January 2, 2020",
+                  "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut..."
+              }
+    }, 
+    {...}, 
+    {...}
   ]
 }
+      
 ```
 
 **Find the [step-by-step solution here](https://github.com/Sanjay-George/Web-Automator/wiki/Crawl-a-simple-blogging-website-%7C-Solution-using-Web-Automator)**
